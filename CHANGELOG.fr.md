@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=4cd659d54d9f1c6947bd46e2ef6be481d5c83130764f0fc1ec9a3d08e5633373 -->
+<!-- phil-dev source-sha256=3d034ba07192c0202bbcee2cfb85eae5a85d3a440e42c98a6eadf5c1039acf22 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/content-templates` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-29
+
+### Corrigé
+
+- Un gabarit déplacé vers un autre contenant ou un autre usage n'est plus le gabarit par défaut de celui qu'il a quitté,
+  même s'il y revient.
 
 ## 0.1.0-alpha - 2026-12-18
 
